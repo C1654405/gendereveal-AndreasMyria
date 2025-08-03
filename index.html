@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Baby Reveal Countdown</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="countdown-container" class="countdown">
+    <h1>A SPECIAL SURPRISE IS ON THE WAY!</h1>
+    <div id="timer">Loading...</div>
+    <p>Come back here at 6 PM on September 6<sup>th</sup> (UK Time) to find out.</p>
+  </div>
+
+  <div id="reveal-container" class="hidden reveal">
+    <h1>It's A<br>Baby<br>Boy!</h1>
+    <p>The name will be announced in November along with the godparents</p>
+    <canvas id="confetti-canvas"></canvas>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+</body>
+</html>
